@@ -1,1 +1,1 @@
-Welcome to the Bugle-Forest wiki!
+Welcome to the Bugle Forest Resource wiki!
