@@ -2,7 +2,7 @@
 (WIP) - Texture in pack, but needs work
 
 ## Wood:
-* Spruce Leaves* - ctm_compact
+* Spruce Leaves* - new model
 * Spruce Log*
 * Spruce Planks* (WIP) - ctm_compact
 
